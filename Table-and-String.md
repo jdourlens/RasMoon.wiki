@@ -1,4 +1,4 @@
-The are the implementation of the [Split](http://en.wikipedia.org/wiki/String_manipulation_algorithm#split) / [Join](http://en.wikipedia.org/wiki/String_manipulation_algorithm#join) functions. 
+These are the implementation of the [Split](http://en.wikipedia.org/wiki/String_manipulation_algorithm#split) / [Join](http://en.wikipedia.org/wiki/String_manipulation_algorithm#join) functions. 
 ## To.String
 
 This function cut a string into substring separated by delimiter
