@@ -1,0 +1,34 @@
+## To.String
+
+This function cut a string into substring separated by delimiter
+
+    RasMoon.Table.To.File(string, delimiter)
+
+## From.String
+
+Concatenate all string of a tab to a new string.
+
+    string = RasMoon.Table.To.File(tab)
+
+## Sample usage
+
+
+    tab = RasMoon.Table.From.String("Hello, my name is Bob.", " ")
+    
+    print("table:")
+    for i,v in ipairs(tab) do
+       print(i,v)
+    end
+    
+    print("to string:", RasMoon.Table.To.String(tab))
+
+Will output:
+
+    table:
+    1	Hello,
+    2	my
+    3	name
+    4	is
+    5	Bob.
+    to string:	Hello,mynameisBob.
+
