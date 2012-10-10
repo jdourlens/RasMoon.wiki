@@ -11,7 +11,7 @@ Concatenate all string of a tab to a new string.
 
     string = RasMoon.Table.To.File(tab)
 
-## Sample usage
+# Sample usage
 
 
     tab = RasMoon.Table.From.String("Hello, my name is Bob.", " ")
