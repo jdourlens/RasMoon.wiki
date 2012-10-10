@@ -20,6 +20,6 @@ RasMoon provides several easing functions for table management. You can easily c
 * [Table and Files: (de)serialization](https://github.com/jdourlens/RasMoon/wiki/Table-and-Files)
 * [Table and Strings: Split/Join](https://github.com/jdourlens/RasMoon/wiki/Table-and-String)
 
-## Optimization
+## Function
 
 * [Memoize : simple way to memoize a function](https://github.com/jdourlens/RasMoon/wiki/Memoize)
