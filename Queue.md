@@ -1,5 +1,7 @@
 The <a href="http://en.wikipedia.org/wiki/Queue_(abstract_data_type)">queue</a> is a really usefull data type. It is also know as **F**irst **I**n **F**irst **O**ut and is the opposite of the <a href="https://github.com/jdourlens/RasMoon/wiki/Stack">stack</a>.
 
+> It can be used with <a href="https://github.com/jdourlens/RasMoon/wiki/Observers">observers</a>.
+
 Members are:
 * push : add element(s)
 * pop : get element
