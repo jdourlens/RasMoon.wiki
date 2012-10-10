@@ -17,5 +17,5 @@ RasMoon offers datastructures
 ## Table
 RasMoon provides several easing functions for table management. You can easily create or transform tables from/to an other source.
 
-* [Table and Files: (de)serialization](https://github.com/jdourlens/RasMoon/wiki/TableFile)
+* [Table and Files: (de)serialization](https://github.com/jdourlens/RasMoon/wiki/Table-and-Files)
 * [Table and String: Split/Join](https://github.com/jdourlens/RasMoon/wiki/TableString)
