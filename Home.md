@@ -13,3 +13,9 @@ RasMoon offers datastructures
 
 ### Observers
 * [Observers](https://github.com/jdourlens/RasMoon/wiki/Observers)
+
+## Table
+RasMoon provide several easing functions for table management. You can easily create or transform tables from/to an other source.
+
+* [Table and Files: (de)serialization](https://github.com/jdourlens/RasMoon/wiki/TableFile)
+* [Table and String: Split/Join](https://github.com/jdourlens/RasMoon/wiki/TableString)
