@@ -2,7 +2,7 @@ Welcome to the RasMoon wiki!
 
 here you'll see the what RasMoon is made of!
 
-RasMoon is licensed under the liberal [zlib/libpng license](http://opensource.org/licenses/zlib-license.php). That means you can use it freely for any purpose including commercial ones.
+> RasMoon is licensed under the liberal [zlib/libpng license](http://opensource.org/licenses/zlib-license.php). That means you can use it freely for any purpose including commercial ones.
 
 ## Data
 ### Data structures
