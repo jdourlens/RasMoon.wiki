@@ -1,5 +1,7 @@
 The <a href="http://en.wikipedia.org/wiki/Stack_(abstract_data_type)">stack</a> is a really usefull data type. It is also know as **L**ast **I**n **F**irst **O**ut and is the opposite of the <a href="https://github.com/jdourlens/RasMoon/wiki/Queue">queue</a>.
 
+> It can be used with <a href="https://github.com/jdourlens/RasMoon/wiki/Observers">observers</a>.
+
 Members are:
 * push : add element(s)
 * pop : get element
