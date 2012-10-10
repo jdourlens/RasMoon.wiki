@@ -1,3 +1,4 @@
+The are the implementation of the [split](http://en.wikipedia.org/wiki/String_manipulation_algorithm#split)/[join](http://en.wikipedia.org/wiki/String_manipulation_algorithm#join) functions. 
 ## To.String
 
 This function cut a string into substring separated by delimiter
@@ -31,4 +32,3 @@ Will output:
     4	is
     5	Bob.
     to string:	Hello,mynameisBob.
-
