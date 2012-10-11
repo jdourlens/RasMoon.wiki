@@ -23,4 +23,4 @@ RasMoon provides several easing functions for table management. You can easily c
 ## Function
 
 * [Memoize : simple way to memoize a function](https://github.com/jdourlens/RasMoon/wiki/Memoize)
-* [Curry : simple way to currify a function](https://github.com/jdourlens/RasMoon/wiki/Curry)
+* [Curry : simple way for currying a function](https://github.com/jdourlens/RasMoon/wiki/Curry)
