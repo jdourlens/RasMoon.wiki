@@ -24,3 +24,9 @@ RasMoon provides several easing functions for table management. You can easily c
 
 * [Memoize : simple way to memoize a function](https://github.com/jdourlens/RasMoon/wiki/Memoize)
 * [Curry : simple way for currying a function](https://github.com/jdourlens/RasMoon/wiki/Curry)
+
+## Math
+
+Because, sometimes you have to deal with numbers and geometry. RasMoon is here for you with the Math module.
+* [Geometry](https://github.com/jdourlens/RasMoon/wiki/Geometry)
+* [Arithmetic](https://github.com/jdourlens/RasMoon/wiki/Arithmetic)
