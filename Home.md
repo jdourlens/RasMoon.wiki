@@ -13,7 +13,7 @@ RasMoon offers common datastructures:
 
 With these data structures you can use:
 * [Iterate and IterateCopy](https://github.com/jdourlens/RasMoon/wiki/Iterate)
-* [Copy](https://github.com/jdourlens/RasMoon/wiki/Copy)
+* [Copy: Copy any data object!](https://github.com/jdourlens/RasMoon/wiki/Copy)
 
 ### Observers
 * [Observers](https://github.com/jdourlens/RasMoon/wiki/Observers)
