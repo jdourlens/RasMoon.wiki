@@ -22,7 +22,7 @@ res will be -1 or 1.
 
 res will be 0 or 1.
 
-## Average
+### Average
 
     average = RasMoon.Math.Average({10,11,10,14})
  
