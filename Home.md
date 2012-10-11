@@ -11,7 +11,7 @@ RasMoon offers common datastructures:
 * [Queue: FIFO (push/pop)](https://github.com/jdourlens/RasMoon/wiki/Queue)
 * [Priority Queue: custom sort (push/pop)](https://github.com/jdourlens/RasMoon/wiki/PriorityQueue)
 
-In addition to these data structures you can use:
+With these data structures you can use:
 * [Iterate and IterateCopy](https://github.com/jdourlens/RasMoon/wiki/Iterate)
 * [Copy](https://github.com/jdourlens/RasMoon/wiki/Copy)
 
