@@ -32,4 +32,4 @@ Will output:
     3	name
     4	is
     5	Bob.
-    to string:	Hello , my name is Bob.
+    to string:	Hello, my name is Bob.
