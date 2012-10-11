@@ -6,7 +6,7 @@ here you'll see the what RasMoon is made of!
 
 ## Data
 ### Data structures
-RasMoon offers datastructures
+RasMoon offers common datastructures:
 * [Stack: LIFO (push/pop)](https://github.com/jdourlens/RasMoon/wiki/Stack)
 * [Queue: FIFO (push/pop)](https://github.com/jdourlens/RasMoon/wiki/Queue)
 * [Priority Queue: custom sort (push/pop)](https://github.com/jdourlens/RasMoon/wiki/PriorityQueue)
@@ -27,6 +27,6 @@ RasMoon provides several easing functions for table management. You can easily c
 
 ## Math
 
-Because, sometimes you have to deal with numbers and geometry. RasMoon is here for you with the Math module.
-* [Geometry](https://github.com/jdourlens/RasMoon/wiki/Geometry)
-* [Arithmetic](https://github.com/jdourlens/RasMoon/wiki/Arithmetic)
+Because sometimes life is hard and you have to deal with numbers and geometry. RasMoon is still there for you:
+* [Geometry: sin(-q) = -sin(q) sin(q + p) = -sin(q) sin(p - q) = sin(q)](https://github.com/jdourlens/RasMoon/wiki/Geometry)
+* [Arithmetic: 1 + 1 = 2](https://github.com/jdourlens/RasMoon/wiki/Arithmetic)
