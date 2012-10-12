@@ -10,7 +10,7 @@ Learn about the apps:
 * [HelloWorld](https://github.com/jdourlens/RasMoon/wiki/HelloWorld)
 * [More about apps](https://github.com/jdourlens/RasMoon/wiki/Apps) 
 
-> You must not use Apps to enjoy all the features of RasMoon.
+> You must not use Apps to enjoy all the features of RasMoon. It's kind of experimentation.
 
 ## Data
 ### Data structures
