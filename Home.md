@@ -8,7 +8,7 @@ here you'll see the what RasMoon is made of!
 The apps are the starting point of a RasMoon program, it allow you to organize your program in different tasks and also get multi-tasking or pseudo multi threading thanks to Lua coroutine's.
 Learn about the apps:
 * [HelloWorld](https://github.com/jdourlens/RasMoon/wiki/HelloWorld)
-* [Play with apps](https://github.com/jdourlens/RasMoon/wiki/Apps) 
+* [More about apps](https://github.com/jdourlens/RasMoon/wiki/Apps) 
 
 ## Data
 ### Data structures
