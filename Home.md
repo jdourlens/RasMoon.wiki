@@ -4,6 +4,12 @@ here you'll see the what RasMoon is made of!
 
 > RasMoon is licensed under the liberal [zlib/libpng license](http://opensource.org/licenses/zlib-license.php). That means you can use it freely for any purpose including commercial ones.
 
+## Apps
+The apps are the starting point of a RasMoon program, it allow you to organize your program in different tasks and also get multi-tasking or pseudo multi threading thanks to Lua coroutine's.
+Learn about the apps:
+* [HelloWorld](https://github.com/jdourlens/RasMoon/wiki/HelloWorld)
+* [Play with apps](https://github.com/jdourlens/RasMoon/wiki/Apps) 
+
 ## Data
 ### Data structures
 RasMoon offers common datastructures:
