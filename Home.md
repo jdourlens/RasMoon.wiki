@@ -18,6 +18,9 @@ With these data structures you can use:
 ### Observers
 * [Observers](https://github.com/jdourlens/RasMoon/wiki/Observers)
 
+### Unique identifier
+* [UID: fast way to get different!](https://github.com/jdourlens/RasMoon/wiki/UID)
+
 ## Table
 RasMoon provides several easing functions for table management. You can easily create or transform tables from/to an other source.
 
