@@ -1,3 +1,5 @@
+> This is the RasMoon.App complete sample. As it's still experimental the documentation is only here as a sample code.
+
 Here is a complete sample:
 
 
