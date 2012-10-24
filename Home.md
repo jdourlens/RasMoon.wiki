@@ -1,6 +1,8 @@
 Welcome to the RasMoon wiki!
 
+<center>
 ![logo](https://raw.github.com/jdourlens/RasMoon/master/img/rasmoon_logo.png)
+</center>
 
 here you'll see the what RasMoon is made of!
 
