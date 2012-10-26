@@ -4,13 +4,13 @@ They are really handy when you must deal with csv files.
 
 This function cut a string into substring separated by delimiter
 
-    RasMoon.Table.To.File(string, delimiter)
+    RasMoon.String.To.Table(string, delimiter)
 
 ## From.String
 
 Concatenate all string of a tab to a new string and add the delim in between.
 
-    string = RasMoon.Table.To.File(tab, delim)
+    string = RasMoon.Table.To.String(tab, delim)
 
 # Sample usage
 
