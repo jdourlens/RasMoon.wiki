@@ -10,6 +10,7 @@ here you'll see the what RasMoon is made of!
 
 # Installation
 
+Just clone the repository and require the ras_index.lua.
 
 # Documentation
 
