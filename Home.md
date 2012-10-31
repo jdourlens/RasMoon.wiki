@@ -76,6 +76,30 @@ Here are the standard <a href="http://en.wikipedia.org/wiki/FIFO_(computing)">FI
 * <code>New.Stack()</code>
 * <code>New.PriorityQueue(sorter)</code> The sorter parameter is the same as in builtin <code>table.sort()</code>.
 
+Here is some sample code for the priority queue. You should note that all other datastructure have the same usage (without the sort function).
+
+```lua
+sorter = function(a, b) return a < b end
+q = New.PriorityQueue(sorter) --Queue Creation                                                                                                                                                       
+q:push(1)
+q:push(9, 4)             --Pushing multiple values                                                                                                                                                   
+print("Size:", q:size())
+print("Pop1:", q:pop()) --use get() to avoid queue modification while watching the next value
+print("Size:", q:size())
+print("Pop2:", q:pop())
+print("Pop3:", q:pop())
+print("Pop4:", q:pop())
+--[[ output:
+Size:	3
+Pop1:	9
+Size:	2
+Pop2:	4
+Pop3:	1
+Pop4:	nil
+]]--
+```
+
+
 #### Not important but usefull
 
 * <code>New.UID()</code> provide an easy way to have uid.
