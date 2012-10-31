@@ -8,7 +8,46 @@ here you'll see the what RasMoon is made of!
 
 > RasMoon is licensed under the liberal [zlib/libpng license](http://opensource.org/licenses/zlib-license.php). That means you can use it freely for any purpose including commercial ones.
 
+# Installation
+
+
 # Documentation
+
+## Core
+
+RasMoon's core is amazing for <b>BIG/PROCEDURE</b> program architecture. The available keywords/functions are most of the time the same as Lua but with a different syntax. The first letter is capital and the parameters a put inside a anonymous table (see sample). You should mix RasMoon Core for main routine of your application then pure lua for little tasks.
+
+* <code>Expression()</code> Create a new expression from a string, function or group of expression
+* <code>Condition()</code> Create a new Condition from a string or function
+* <code>If()</code> {condition, do:Expression, Else:Expression}
+* <code>While()</code> {condition, do:Expression}
+* <code>Type()</code> Same as builtin <code>type()</code> but with Expression and Condition support Type{}.
+* <code>Print()</code> Same as bultin <code>print()</code> but enhanced with table.
+
+```lua
+X = -2
+
+printX = function() print(X) end
+
+Condition { 'Negative', 'X < 0' } -- {name of condition, code}
+Expression { 'increment', 'X++' } -- {name of expression, code or function or Group{}}
+Expression { 'false' , 'print("X is not positive")' }
+Expression { 'printAndIncrement', Group {'print("New iteration")', printX, 'increment' } }
+
+
+If { 'Negative' , 'false' }
+While { 'Negative' , 'printAndIncrement' }
+If { 'Negative' , false, 'print("X is positive")' } --If {Cond, then else}
+
+--[[ output:
+X is not positive
+New iteration
+-2
+New iteration
+-1
+X is positive
+]]--
+```
 
 ## String extension
 
