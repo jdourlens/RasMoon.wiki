@@ -83,7 +83,7 @@ Here is some sample code for the priority queue. You should note that all other 
 sorter = function(a, b) return a < b end
 q = New.PriorityQueue(sorter) --Queue Creation                                                                                                                                                       
 q:push(1)
-q:push(9, 4)             --Pushing multiple values                                                                                                                                                   
+q:push(9, 4)             --Pushing multiple values
 print("Size:", q:size())
 print("Pop1:", q:pop()) --use get() to avoid queue modification
 print("Size:", q:size())
