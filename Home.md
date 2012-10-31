@@ -81,7 +81,7 @@ Here is some sample code for the priority queue. You should note that all other 
 
 ```lua
 sorter = function(a, b) return a < b end
-q = New.PriorityQueue(sorter) --Queue Creation                                                                                                                                                       
+q = New.PriorityQueue(sorter) --Queue Creation
 q:push(1)
 q:push(9, 4)             --Pushing multiple values
 print("Size:", q:size())
