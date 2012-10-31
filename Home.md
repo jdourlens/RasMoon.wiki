@@ -133,3 +133,12 @@ this is the callback!
 this is the old val 5
 ]]--
 ```
+
+* <code>New.File(filename)</code> returns a table containing a file content line by line
+usage:
+```lua
+myFile = New.File("test.txt")
+for line, content in ipairs(myFile) do
+   print(line, content)
+end
+```
