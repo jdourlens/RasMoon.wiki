@@ -143,3 +143,7 @@ for line, content in ipairs(myFile) do
    print(line, content)
 end
 ```
+
+## Code fast
+
+Because writting <code>if object ~= nil then</code> must be simpler, RasMoon let's you write <code>a(object)</code>.
