@@ -50,6 +50,14 @@ X is positive
 ]]--
 ```
 
+## Code fast
+
+* Because writting <code>if object ~= nil then</code> must be simpler, RasMoon let's you write <code>if _(object) then</code>.
+
+### Only in RasMoon evaluated code:
+* Use C's increment <code>++</code>, <code>--</code>. eg: <code>Value++</code> will be executed as <code>Value = Value + 1</code>
+* Use C's increment assignation like <code>+=</code>, <code>-=</code>, <code>*=</code>, <code>/=</code>. eg: <code>Value += 1</code> will be executed as <code>Value = Value + 1</code>
+
 ## String extension
 
 RasMoon extend the standard Lua String librairy with the following function:
@@ -143,7 +151,3 @@ for line, content in ipairs(myFile) do
    print(line, content)
 end
 ```
-
-## Code fast
-
-Because writting <code>if object ~= nil then</code> must be simpler, RasMoon let's you write <code>a(object)</code>.
