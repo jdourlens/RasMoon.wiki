@@ -151,3 +151,45 @@ for line, content in ipairs(myFile) do
    print(line, content)
 end
 ```
+
+## Functions
+
+* <code>Function.Memoize(function, hard = false)</code> returns the [Memoized function](http://en.wikipedia.org/wiki/Memoization). If hard is set to true. The garbage collector won't mind of the memoized function (kind of dangerous for memory usage).
+
+```lua
+function test(s)
+   print("working")
+   return (s .. "funny!")
+end
+
+mtest = Function.Memoize(test)
+print(mtest("this is "))
+print(mtest("this is "))
+print(mtest("this is not "))
+print(mtest("this is "))
+print(mtest("this is not "))
+--[[output:
+working
+this is funny!
+this is funny!
+working
+this is not funny!
+this is funny!
+this is not funny!
+]]--
+```
+
+* <code>Function.Curry(function, ... (params))</code> returns the [Curryied function](http://en.wikipedia.org/wiki/Currying). 
+
+```lua
+function test2(name, x, y)
+   print("my name is " .. name .." and i'm at " .. x .. "/" .. y ..".")
+end
+
+ctest = Function.Curry(test2, 10, 12)
+ctest("Bob")
+
+--[[outputs:
+my name is Bob and i'm at 10/12.
+--]]
+```
