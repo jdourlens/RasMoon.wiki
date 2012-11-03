@@ -23,6 +23,7 @@ RasMoon's core is amazing for <b>BIG/PROCEDURE</b> program architecture. The ava
 * <code>Do {}</code> Execute an expression.
 * <code>If {}</code> {condition, do:Expression, Else:Expression}
 * <code>While {}</code> {condition, do:Expression}
+* <code>For {}</code> {table, do:Expression(key, value)}
 * <code>Type {}</code> Same as builtin <code>type()</code> but with Expression and Condition support Type{}.
 * <code>Print {}</code> Same as bultin <code>print()</code> but enhanced with table.
 * <code>Group {}</code> returns an expression from  multiple expressions.
