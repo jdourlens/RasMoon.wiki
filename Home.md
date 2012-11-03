@@ -20,11 +20,12 @@ RasMoon's core is amazing for <b>BIG/PROCEDURE</b> program architecture. The ava
 
 * <code>Expression {}</code> Create a new expression from a string, function or group of expression
 * <code>Condition {}</code> Create a new Condition from a string or function
+* <code>Do {}</code> Execute an expression.
 * <code>If {}</code> {condition, do:Expression, Else:Expression}
 * <code>While {}</code> {condition, do:Expression}
 * <code>Type {}</code> Same as builtin <code>type()</code> but with Expression and Condition support Type{}.
 * <code>Print {}</code> Same as bultin <code>print()</code> but enhanced with table.
-
+* <code>Group {}</code> returns an expression from  multiple expressions.
 ```lua
 X = -2
 
