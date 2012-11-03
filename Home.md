@@ -68,6 +68,7 @@ RasMoon extend the standard Lua String librairy with the following function:
 * <code>string.starts(string, starting)</code> Check if string starts with 'starting'
 * <code>string.ends(string, ending)</code> Check if string ends with 'ending'
 * <code>string.explode(string)</code> Explode the string in a table of char
+* <code>string.stripchar(string, char)</code> remove chr character from a string.
 
 ## Data and objects
 
