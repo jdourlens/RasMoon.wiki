@@ -37,7 +37,7 @@ Expression { 'false' , 'print("X is not positive")' }
 Expression { 'printAndIncrement', Group {'print("New iteration")', printX, 'increment' } }
 
 
-If { 'Negative' , 'false' }
+If { 'Negative' , 'false' } --Could be Do{'false'}
 While { 'Negative' , 'printAndIncrement' }
 If { 'Negative' , false, 'print("X is positive")' } --If {Cond, then else}
 
