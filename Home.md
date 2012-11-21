@@ -30,9 +30,9 @@ RasMoon extend the standard Lua String librairy with the following function:
 
 ### Data namespace
 
-* <code>Data.copy(table)</code> aka <code>table.copy(table)</code> Returns a copy of a table!
-* <code>Data.save(table, filename)</code> Save a table and all it's content to a file
-* <code>Data.restore(filename)</code> aka <code>table.restore(filename)</code> Returns the table saved in a file.
+* <code>Data.Copy(table)</code> aka <code>table.copy(table)</code> Returns a copy of a table!
+* <code>Data.Save(table, filename)</code> Save a table and all it's content to a file
+* <code>Data.Restore(filename)</code> aka <code>table.restore(filename)</code> Returns the table saved in a file.
 
 ### New Objects
 
