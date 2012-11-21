@@ -12,51 +12,9 @@ Just clone the repository and require the <code>index.lua</code>.
 
 # Documentation
 
-## Core
-
-RasMoon's core is amazing for <b>BIG/PROCEDURE</b> program architecture. The available keywords/functions are most of the time the same as Lua but with a different syntax. The first letter is capital and the parameters a put inside a anonymous table (see sample). You should mix RasMoon Core for main routine of your application then pure lua for little tasks.
-
-* <code>Expression {}</code> Create a new expression from a string, function or group of expression
-* <code>Condition {}</code> Create a new Condition from a string or function
-* <code>Do {}</code> Execute an expression.
-* <code>If {}</code> {condition, do:Expression, Else:Expression}
-* <code>While {}</code> {condition, do:Expression}
-* <code>For {}</code> {table, do:Expression(key, value)}
-* <code>Type {}</code> Same as builtin <code>type()</code> but with Expression and Condition support Type{}.
-* <code>Print {}</code> Same as bultin <code>print()</code> but enhanced with table.
-* <code>Group {}</code> returns an expression from  multiple expressions.
-```lua
-X = -2
-
-printX = function() print(X) end
-
-Condition { 'Negative', 'X < 0' } -- {name of condition, code}
-Expression { 'increment', 'X++' } -- {name of expression, code or function or Group{}}
-Expression { 'false' , 'print("X is not positive")' }
-Expression { 'printAndIncrement', Group {'print("New iteration")', printX, 'increment' } }
-
-
-If { 'Negative' , 'false' } --Could be Do{'false'}
-While { 'Negative' , 'printAndIncrement' }
-If { 'Negative' , false, 'print("X is positive")' } --If {Cond, then else}
-
---[[ output:
-X is not positive
-New iteration
--2
-New iteration
--1
-X is positive
-]]--
-```
-
 ## Code fast
 
 * Because writting <code>if object ~= nil then</code> must be simpler, RasMoon let's you write <code>if _(object) then</code>.
-
-### Only in RasMoon evaluated code:
-* Use C's increment <code>++</code>, <code>--</code>. eg: <code>Value++</code> will be executed as <code>Value = Value + 1</code>
-* Use C's increment assignation like <code>+=</code>, <code>-=</code>, <code>*=</code>, <code>/=</code>. eg: <code>Value += 1</code> will be executed as <code>Value = Value + 1</code>
 
 ## String extension
 
